@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة تحكم موقع ROUH</title>
+<link rel="icon" href="../assets/img/icon-192.png" sizes="192x192">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <div class="bar-title">
+      <span class="bar-brand">ROUH</span>
+      <span class="bar-sub">لوحة التحكم</span>
+    </div>
+    <div class="bar-actions">
+      <a class="ghost" href="../index.html" target="_blank" rel="noopener">فتح الموقع</a>
+      <button class="ghost" id="btn-reset" type="button">رجوع لآخر نسخة</button>
+      <button class="solid" id="btn-download" type="button">تحميل content.json</button>
+    </div>
+  </div>
+</header>
+
+<div class="notice" id="notice" hidden>
+  <span id="notice-text"></span>
+  <button class="link" id="notice-clear" type="button">امسح المسودة</button>
+</div>
+
+<main class="layout">
+  <section class="editor" id="editor" aria-label="حقول الموقع">
+    <p class="intro-note">
+      عدّل الكلام في الخانات. التعديل بيتحفظ كمسودة على الجهاز ده، ولما تخلص اضغط
+      <b>تحميل content.json</b> وارفع الملف مكان القديم في الريبو.
+    </p>
+    <div id="groups"></div>
+    <div class="end-note">
+      <p>الصفحة دي مالهاش أي حماية: أي حد يعرف اللينك يقدر يفتحها. مفيش فيها أي حاجة سرية، ومفيش أي حاجة بتتحفظ على السيرفر.</p>
+    </div>
+  </section>
+
+  <aside class="preview" aria-label="معاينة">
+    <div class="preview-bar">
+      <span>معاينة</span>
+      <div class="preview-tabs">
+        <button class="tab is-on" data-w="390" type="button">موبايل</button>
+        <button class="tab" data-w="1280" type="button">كمبيوتر</button>
+      </div>
+    </div>
+    <div class="preview-frame" id="preview-frame">
+      <iframe id="preview" src="../index.html?preview=1" title="معاينة الموقع"></iframe>
+    </div>
+  </aside>
+</main>
+
+<input type="file" id="file-input" accept=".json,application/json" hidden>
+<input type="file" id="img-input" accept="image/*" hidden>
+
+<script src="admin.js"></script>
+</body>
+</html>
